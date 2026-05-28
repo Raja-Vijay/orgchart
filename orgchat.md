@@ -1,89 +1,63 @@
 ```mermaid
-%%{init: {'theme':'default'}}%%
-graph TD
+flowchart TB
 
-    SasikumarS["Sasikumar S"]
+    CEO["Sasikumar S"]
 
-    MadanKumarB["MadanKumar B"]
-    RaguramP["Raguram P"]
-    MohankumarS["Mohankumar S"]
+    CEO --> MK["MadanKumar B"]
+    CEO --> RP["Raguram P"]
+    CEO --> MS["Mohankumar S"]
 
-    GokulaKrishanS["Gokula Krishan S"]
-    MeenakshiSundaram["Meenakshi Sundaram"]
-    SakthivelA["Sakthivel A"]
-    KarthikeyanMahadevan["Karthikeyan Mahadevan"]
+    %% Madan Kumar Team
+    subgraph Team_MadanKumar
+        direction TB
 
-    NandhuP["Nandhu P"]
-    PurushothamanK["Purushothaman K"]
-    DivakarMuthu["Divakar Muthu"]
+        MK --> GK["Gokula Krishan S"]
+        MK --> ME["Meenakshi Sundaram"]
+        MK --> SA["Sakthivel A"]
+        MK --> KM["Karthikeyan Mahadevan"]
+        MK --> SK["Sathish Kumar S"]
 
-    PawanKC["Pawan K C"]
-    HarishP["Harish P"]
-    PadmaSriBalraj["Padma Sri Balraj"]
-    JayaSuriyaR["Jaya Suriya R"]
-    JagadeeswaranB["Jagadeeswaran B"]
+        GK --> SG["Sangeetha K"]
 
-    PriyadharshiniS["Priyadharshini S"]
-    MohanarajR["Mohanaraj R"]
-    PraveenKumaraswamy["Praveen Kumaraswamy"]
+        SA --> NP["Nandhu P"]
 
-    ArchanaSamundeeswariS["Archana Samundeeswari S"]
-    PrasannavenkatesanKrishnan["Prasannavenkatesan Krishnan"]
+        ME --> PKC["Pawan K C"]
+        ME --> HP["Harish P"]
+        ME --> PSB["Padma Sri Balraj"]
+        ME --> JSR["Jaya Suriya R"]
+        ME --> JB["Jagadeeswaran B"]
 
-    NarenthiranK["Narenthiran K"]
-    GopiShankarS["Gopi Shankar S"]
+        KM --> PUK["Purushothaman K"]
+        KM --> DM["Divakar Muthu"]
 
-    VenkatesanA["Venkatesan A"]
-    AravinthR["Aravinth R"]
+        PUK --> ASS["Archana Samundeeswari S"]
 
-    SathishKumarS["Sathish Kumar S"]
-    RajaVijayUS["Raja Vijay U S"]
-    HariharanJ["Hariharan J"]
-    RamanaV["Ramana V"]
-    DhanyaV["Dhanya V"]
+        DM --> PRS["Priyadharshini S"]
+        DM --> MRR["Mohanraj R"]
+        DM --> PK["Praveen Kumaraswamy"]
 
-    SangeethaK["Sangeetha K"]
+        MRR --> VA["Venkatesan A"]
 
-    SasikumarS --> MadanKumarB
-    SasikumarS --> RaguramP
-    SasikumarS --> MohankumarS
+        PK --> PVK["Prasannavenkatesan Krishnan"]
 
-    MadanKumarB --> GokulaKrishanS
-    MadanKumarB --> MeenakshiSundaram
-    MadanKumarB --> SakthivelA
-    MadanKumarB --> KarthikeyanMahadevan
-    MadanKumarB --> SathishKumarS
+        SK --> RV["Raja Vijay U S"]
+        SK --> HJ["Hariharan J"]
+        SK --> RM["Ramana V"]
+        SK --> DV["Dhanya V"]
+    end
 
-    SakthivelA --> NandhuP
+    %% Raguram Team
+    subgraph Team_Raguram
+        direction TB
 
-    KarthikeyanMahadevan --> PurushothamanK
-    KarthikeyanMahadevan --> DivakarMuthu
+        RP --> NK["Narenthiran K"]
+        RP --> GS["Gopi Shankar S"]
+    end
 
-    PurushothamanK --> ArchanaSamundeeswariS
+    %% Mohankumar Team
+    subgraph Team_Mohankumar
+        direction TB
 
-    DivakarMuthu --> PriyadharshiniS
-    DivakarMuthu --> MohanarajR
-    DivakarMuthu --> PraveenKumaraswamy
-
-    PraveenKumaraswamy --> PrasannavenkatesanKrishnan
-
-    MohanarajR --> VenkatesanA
-
-    MeenakshiSundaram --> PawanKC
-    MeenakshiSundaram --> HarishP
-    MeenakshiSundaram --> PadmaSriBalraj
-    MeenakshiSundaram --> JayaSuriyaR
-    MeenakshiSundaram --> JagadeeswaranB
-
-    RaguramP --> NarenthiranK
-    RaguramP --> GopiShankarS
-
-    MohankumarS --> AravinthR
-
-    SathishKumarS --> RajaVijayUS
-    SathishKumarS --> HariharanJ
-    SathishKumarS --> RamanaV
-    SathishKumarS --> DhanyaV
-
-    GokulaKrishanS --> SangeethaK
+        MS --> AR["Aravinth R"]
+    end
 ```
